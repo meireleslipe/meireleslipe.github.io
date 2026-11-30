@@ -17,7 +17,7 @@
 
 <header class="topo">
   <div class="topo-in">
-    <a class="marca" href="#inicio"><span>FM</span> Felipe Meireles</a>
+    <a class="marca" href="#inicio"><span class="marca-ico">FM</span><span class="marca-nome">Felipe Meireles</span></a>
     <nav class="topo-nav" aria-label="Seções">
       <a href="#servicos">Serviços</a>
       <a href="#projetos">Projetos</a>
@@ -62,7 +62,8 @@
     <div><b>SAP Certified</b><span>ABAP Cloud · válida até 2029</span></div>
     <div><b id="n-cursos">—</b><span>cursos concluídos</span></div>
     {% assign projetos = site.pages | where: "parent", "SAP Cloud Integration" | sort: "nav_order" %}
-    <div><b>{{ projetos.size }}</b><span>projetos de integração publicados</span></div>
+    {% assign quests = site.data.projetos_quests %}
+    <div><b>{{ projetos.size | plus: quests.size }}</b><span>projetos práticos publicados</span></div>
     <div><b>PJ</b><span>CNPJ ativo para contratação</span></div>
   </div>
 </section>
@@ -111,8 +112,23 @@
 <section class="secao secao-alt" id="projetos">
   <div class="secao-in">
     <p class="kicker">Portfólio técnico</p>
-    <h2>Projetos de integração</h2>
-    <p class="secao-sub">iFlows construídos no SAP Cloud Integration, com arquitetura, testes e projeto para download.</p>
+    <h2>Projetos</h2>
+    <p class="secao-sub">Entregas práticas: iFlows no SAP Cloud Integration{% if quests.size > 0 %} e quests concluídas no Moovi Quests, validadas missão a missão{% endif %}.</p>
+    {% if quests.size > 0 %}
+    <h3 class="proj-grupo">Projetos práticos · Moovi Quests</h3>
+    <div class="projetos">
+      {% assign quests_ord = quests | sort: "concluido_em" | reverse %}
+      {% for q in quests_ord %}
+      <article class="projeto projeto-quest">
+        <span class="projeto-tag projeto-tag-quest">Moovi Quests</span>
+        <h3>{{ q.titulo }}</h3>
+        <p>{{ q.descricao }}</p>
+        <span class="projeto-meta">{{ q.trilha }} · {{ q.missoes }} missões · {{ q.mes }}</span>
+      </article>
+      {% endfor %}
+    </div>
+    <h3 class="proj-grupo">Integrações · SAP Cloud Integration</h3>
+    {% endif %}
     <div class="projetos">
       {% for p in projetos %}
       <a class="projeto" href="{{ p.url | relative_url }}">

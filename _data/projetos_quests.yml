@@ -1,0 +1,4 @@
+# Quests concluídas no Moovi Quests, mostradas como projetos na página inicial.
+# Mantido pela tarefa automática "Cursos SAP → Currículo" a partir do Painel Pessoal.
+# Campos: id (quest_id), titulo, trilha, fase, descricao, missoes, concluido_em (AAAA-MM-DD), mes (mmm/aaaa)
+[]

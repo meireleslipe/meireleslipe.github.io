@@ -46,7 +46,7 @@ img { max-width: 100%; }
 }
 .topo-in { max-width: 1160px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 24px; }
 .marca { color: #fff; text-decoration: none; font-weight: 700; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
-.marca span {
+.marca-ico {
   display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 9px;
   background: linear-gradient(135deg, var(--azul), #3ba2ff); font-size: 13px; letter-spacing: .02em;
 }
@@ -208,3 +208,19 @@ code { background: var(--azul-claro); color: #0a4f96; padding: 2px 8px; border-r
   .timeline li { grid-template-columns: 1fr; gap: 2px; }
   .cert { flex-direction: column; text-align: center; }
 }
+
+/* projetos do Moovi Quests */
+.proj-grupo { font-size: 15px !important; text-transform: uppercase; letter-spacing: .06em; color: var(--texto-2); margin: 8px 0 14px !important; }
+.projetos + .proj-grupo { margin-top: 34px !important; }
+.projeto-quest:hover { transform: none; border-color: var(--borda); }
+.projeto-tag-quest { color: #7a5200; background: #fff4d6; }
+.projeto-meta { color: var(--muted); font-size: 13.5px; font-weight: 600; }
+
+/* telas bem estreitas */
+@media (max-width: 420px) {
+  .topo-in { gap: 10px; padding: 10px 12px; }
+  .marca { font-size: 14px; }
+  .btn-pq { padding: 8px 12px; font-size: 13px; }
+  .hero-ctas .btn { width: 100%; }
+}
+@media (max-width: 340px) { .marca-nome { display: none; } }
