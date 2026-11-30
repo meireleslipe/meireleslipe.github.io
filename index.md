@@ -82,6 +82,13 @@ Meu foco está em construir soluções com atenção a **arquitetura, performanc
 
 ---
 
+### Inteligência Artificial Aplicada
+
+- Model Context Protocol (MCP): arquitetura, MCP Servers, ferramentas, recursos e prompts
+- Integração de assistentes de IA com ferramentas e fontes de dados externas
+
+---
+
 ## Stack Técnica
 
 | Área | Tecnologias |
@@ -93,6 +100,7 @@ Meu foco está em construir soluções com atenção a **arquitetura, performanc
 | **Integração** | CPI - PI/PO · RFC · REST · SOAP · IDoc |
 | **Performance** | ST05 · SAT · SQL Optimization |
 | **Arquitetura** | Clean Core · Side-by-Side Extensions |
+| **IA** | MCP (Model Context Protocol) · MCP Servers |
 
 ---
 
@@ -113,6 +121,10 @@ Atuação em soluções alinhadas a princípios de **Clean Core**, extensibilida
 ### Performance & Troubleshooting
 
 Investigação de problemas técnicos e análise de performance utilizando ferramentas como **ST05** e **SAT**, com foco na identificação de gargalos e otimização de processos.
+
+### IA Aplicada ao Desenvolvimento
+
+Uso do **Model Context Protocol (MCP)** para conectar assistentes de IA a ferramentas e fontes de dados, explorando MCP Servers como Exa e Hugging Face.
 
 ---
 
@@ -164,6 +176,7 @@ SAP Learning · Emitida em jan/2024 · Expira em fev/2029
 - Arquitetura de soluções
 - Integração entre sistemas
 - Performance e otimização de aplicações SAP
+- Inteligência Artificial aplicada (MCP)
 
 ---
 
