@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }} · Consultor SAP</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta property="og:title" content="{{ site.title }} · Consultor SAP">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:image" content="{{ '/assets/images/perfil.jpg' | absolute_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/landing.css' | relative_url }}">
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-in">
+    <a class="marca" href="#inicio"><span>FM</span> Felipe Meireles</a>
+    <nav class="topo-nav" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#cursos">Certificação e cursos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-pri btn-pq" href="https://wa.me/5541987784231" target="_blank" rel="noopener">Fale comigo</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="hero-eyebrow">Consultor SAP · Atendimento PJ</p>
+      <h1>Felipe Meireles</h1>
+      <p class="hero-cargo">Senior SAP Developer</p>
+      <p class="hero-pitch">
+        Desenvolvo e integro soluções no ecossistema SAP, do ABAP clássico ao
+        <strong>S/4HANA, ABAP Cloud e SAP BTP</strong>, com foco em arquitetura,
+        performance e <strong>Clean Core</strong>.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-pri" href="https://wa.me/5541987784231" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+        <a class="btn btn-sec" href="#projetos">Ver projetos</a>
+      </div>
+      <p class="hero-links">
+        <a href="https://www.linkedin.com/in/felipe-meireles-775b1b24/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/meireleslipe" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:meireles.lipe@gmail.com">E-mail</a>
+      </p>
+    </div>
+    <div class="hero-foto">
+      <img src="{{ '/assets/images/perfil.jpg' | relative_url }}" alt="Foto de Felipe Meireles">
+      <div class="selo">
+        <b>SAP Certified Associate</b>
+        <span>Back-End Developer · ABAP Cloud</span>
+      </div>
+    </div>
+  </div>
+  <div class="numeros">
+    <div><b>SAP Certified</b><span>ABAP Cloud · válida até 2029</span></div>
+    <div><b id="n-cursos">—</b><span>cursos concluídos</span></div>
+    {% assign projetos = site.pages | where: "parent", "SAP Cloud Integration" | sort: "nav_order" %}
+    <div><b>{{ projetos.size }}</b><span>projetos de integração publicados</span></div>
+    <div><b>PJ</b><span>CNPJ ativo para contratação</span></div>
+  </div>
+</section>
+
+<main>
+
+<section class="secao" id="servicos">
+  <div class="secao-in">
+    <p class="kicker">O que eu entrego</p>
+    <h2>Serviços</h2>
+    <div class="servicos">
+      <article class="servico">
+        <span class="ico" aria-hidden="true">{ }</span>
+        <h3>Desenvolvimento ABAP &amp; S/4HANA</h3>
+        <p>ABAP clássico e OO, CDS Views, enhancements, BAdIs, ALV e Data Dictionary para evoluir o seu ERP com qualidade.</p>
+      </article>
+      <article class="servico">
+        <span class="ico" aria-hidden="true">⇄</span>
+        <h3>Integrações SAP</h3>
+        <p>SAP Integration Suite (CPI) e PI/PO: iFlows, mappings, OData, REST, SOAP, IDoc e adapters FTP, JDBC e Mail.</p>
+      </article>
+      <article class="servico">
+        <span class="ico" aria-hidden="true">▣</span>
+        <h3>Apps SAP Fiori &amp; SAPUI5</h3>
+        <p>Aplicações Fiori Freestyle com MVC, OData, roteamento, i18n e publicação no Fiori Launchpad.</p>
+      </article>
+      <article class="servico">
+        <span class="ico" aria-hidden="true">☁</span>
+        <h3>Extensões no SAP BTP</h3>
+        <p>ABAP Cloud, Cloud Foundry e extensões side-by-side que mantêm o core limpo e pronto para upgrades.</p>
+      </article>
+      <article class="servico">
+        <span class="ico" aria-hidden="true">⚡</span>
+        <h3>Performance &amp; Troubleshooting</h3>
+        <p>Investigação com ST05 e SAT para achar gargalos e otimizar programas e processos críticos.</p>
+      </article>
+      <article class="servico">
+        <span class="ico" aria-hidden="true">◎</span>
+        <h3>Modernização Clean Core</h3>
+        <p>Apoio na transição do ABAP tradicional para S/4HANA e arquiteturas modernas da SAP.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="secao secao-alt" id="projetos">
+  <div class="secao-in">
+    <p class="kicker">Portfólio técnico</p>
+    <h2>Projetos de integração</h2>
+    <p class="secao-sub">iFlows construídos no SAP Cloud Integration, com arquitetura, testes e projeto para download.</p>
+    <div class="projetos">
+      {% for p in projetos %}
+      <a class="projeto" href="{{ p.url | relative_url }}">
+        <span class="projeto-tag">SAP CPI</span>
+        <h3>{{ p.title | remove_first: "SAP CPI |" | strip }}</h3>
+        <p>{{ p.description | truncate: 150 }}</p>
+        <span class="projeto-mais">Ver projeto →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<div id="conteudo" class="conteudo">
+{{ content }}
+</div>
+
+<section class="cta-final" id="contato">
+  <div class="secao-in">
+    <h2>Vamos conversar sobre o seu projeto SAP?</h2>
+    <p>Atendo como pessoa jurídica (CNPJ 69.468.710/0001-47). Conte o desafio e eu respondo com a melhor forma de ajudar.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-pri" href="https://wa.me/5541987784231" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-claro" href="mailto:meireles.lipe@gmail.com">meireles.lipe@gmail.com</a>
+      <a class="btn btn-claro" href="https://www.linkedin.com/in/felipe-meireles-775b1b24/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  Felipe Meireles · Consultor SAP · CNPJ 69.468.710/0001-47
+</footer>
+
+<script src="{{ '/assets/js/landing.js' | relative_url }}"></script>
+</body>
+</html>
