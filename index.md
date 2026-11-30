@@ -127,6 +127,9 @@ SAP Learning · Emitida em jan/2024 · Expira em fev/2029
 
 ### Cursos
 
+- **MCP na Prática**  
+  Moovi · Emitido em nov/2026
+
 - **Process Integration (PI/PO)**  
   Moovi · Emitido em mai/2026
 
